@@ -1,0 +1,38 @@
+html,body{
+    height:100%;
+    width:100%;
+}
+/* .blue{
+    background-color: blue;
+    color: white;
+}
+.red{
+    background-color: red;
+    color:white;
+}
+.text-dark{
+    color:black;
+    align-items: center;
+    padding:3px;
+    margin-top:0px;
+} */    
+.light{
+
+    height:300px;
+    width:300px;
+    background:red;  
+    border-radius: 50%;
+    place-items: center;
+    margin-top: 250px;
+    margin-left: 520px;
+    
+ }
+.change{
+    height: 300px;
+    width:300px;
+    border-radius: 50%;
+    place-items: center;
+    margin-top: 250px;
+    margin-left: 520px;
+    
+ }

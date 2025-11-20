@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <title>gun game</title>
+    <body>
+       <script>
+        let nuvve=prompt("enter s or w or g")
+        let cpu1=["s","w","g"]
+        let cpu =cpu1[Math.floor(Math.random() * 3)]
+        const match=(cpu,nuvve)=>{
+            if(cpu===nuvve){
+                return "Iddaru"
+            }
+            else if(cpu==='s' && nuvve==='w'){
+                return "cpu"
+            }
+
+            else if(cpu==='w' && nuvve==='s'){
+                return "nuvve"
+            }
+            else if(cpu==='s' && nuvve==='g'){
+                return "nuvve"
+            }
+            else if(cpu==='g' && nuvve==='s'){
+                return "cpu"
+            }
+            else if(cpu==='g' && nuvve==='w'){
+                return "cpu"
+            }
+            else if(cpu==='w' && nuvve==='g'){
+                return "nuvve"
+            }
+        }
+        let final=match(nuvve,cpu)
+        document.write('cpu:'+cpu+'<br>')
+        document.write('nuvve:'+nuvve+'<br>')
+        document.write('the winner is:'+final)
+       </script>
+    </body>
+</html>

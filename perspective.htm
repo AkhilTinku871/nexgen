@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <title>perspective</title>
+    <body>
+        <div class="container">
+            <img src="solo_leveling.jpg">
+            <h1 class="headings">solo_leveling Anime</h1>
+            <img src="sololeveling.jpeg">
+            <h1 class="headings">solo_leveling Anime</h1>
+            <img src="solo.jpeg">
+            <h1 class="headings">solo_leveling Anime</h1>
+            
+        </div>
+        <style>
+            *{
+                margin:0;
+                padding:0;
+                background-color: black;
+            
+            }
+            .container{
+                display:flex;
+                flex-wrap: wrap;
+                height:300px;
+                width:500px;
+                align-items: center;
+                justify-content: center;
+                margin-top: 100px;
+                margin-left: 300px;
+            }
+            .container img{
+                overflow: hidden;
+                background-repeat: no-repeat;
+                height: 400px;
+                width: 400px;
+                border-radius: 15px;
+                object-fit: cover;
+                perspective: 100px;
+                z-index:2;
+            }
+            .container img:hover{
+                transform:translateX(-300px) perspective(500px) rotateY(45deg);
+                transition: 1s ease-in;
+            }
+            .headings{
+                   height:300px;
+                   width:300px;
+                   border-radius: 15px;
+                   text-align: center;
+                   justify-items: center;
+                   align-content: center;
+                   padding: 50px;
+                   background-color: darkgrey;
+                   text-transform: capitalize;
+                   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                   font-size: 25px;
+                   color:aliceblue;   
+                   transform: translateY(-400px);
+                   z-index:1;         
+            }
+        </style>
+    </body>
+</html>

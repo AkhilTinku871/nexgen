@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+    background-color: black;
+    z-index: 1;
+}
+
+.carousel{
+    width:100%;
+    z-index: 0;
+    overflow-x: auto;
+    margin-left: 34px;
+    display:flex;
+    gap:1em;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    anchor-name: --carousel;
+    scroll-marker-group:after;
+}
+.carousel::scroll-marker-group{
+    display: flex;
+    justify-content: center;
+    gap:.5em;
+}
+.carts::scroll-marker{
+    content:'';
+    margin-top: 20px;
+    height:.6em;
+    width:.6em;
+    background-color: aliceblue;
+    border-radius: 50%;
+
+}
+.carts::scroll-marker:target-current{
+    background-color: blueviolet;
+}
+.carousel::-webkit-scrollbar{
+    display:none;
+    z-index: 0;
+}
+.carousel::scroll-button(right),.carousel::scroll-button(left){
+    content:'\25BA';
+    border:none;
+    background-color: aqua;
+    font-family: Consolas;
+    font-size: 2.5em;
+    color:black;
+    height:47px;
+    width:47px;
+    border-radius: 10px;
+    padding-right: .1em;
+    padding-bottom: .1em;
+    cursor:pointer;
+    position: fixed;
+    position-anchor: --carousel;
+    position-area: right bottom;
+    translate:-180%;
+    margin-right:10px;
+}
+
+.carousel::scroll-button(left){
+    content:'\25BA';
+    border:none;
+    rotate:180deg;
+   position-area: left bottom;
+   margin-top: 10px;
+   margin-left: 0px;
+   translate:180%;
+    /* background-color: aqua;
+    font-family: Consolas;
+    font-size:3em;
+    rotate: 180deg;
+    color:black;
+    height:47px;
+    width:47px;
+    border-radius:10px;
+    padding-bottom: .1em;
+    cursor:pointer; */
+}
+.carousel::scroll-button(right):disabled,.carousel::scroll-button(left):disabled{
+    opacity: 0.5;
+    cursor: auto;
+}
+.carts {
+    scroll-snap-align: start;
+    flex:0 0 30em;
+    aspect-ratio: 5/3;
+    height: 300px;
+    width: 200px;
+    object-fit: cover;
+    padding-left:30px;
+    padding-right: 15px;
+    border-radius:5em;
+    text-align: center;
+    align-content: center;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    margin-left: 120px;
+    margin-top: 190px;
+}
+@media(max-width:500px){
+    .carts{
+        flex:0 0 100%;
+    }
+}

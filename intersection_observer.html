@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <title>intersection observer</title>
+    <link rel="stylesheet" href="observer.css">
+    <body>
+        <section id="my">
+            <h2 class="text">some of the pictures</h2>
+            <div class="grid-container">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                <img src="solo.jpeg">
+                </div>
+        </section>
+        <script>
+            const section=document.querySelector("#my");
+            const images=document.querySelectorAll("#my img");
+            const observer=new IntersectionObserver((entries)=>{
+               entries.forEach(entry=>{
+                if(entry.isIntersecting){
+                    entry.target.classList.add("show");
+                }else{
+                    entry.target.classList.remove("show");
+                }
+                })
+            },
+                {
+                    rootMargin:"0px 0px -400px 400px"
+                })
+               images.forEach(imgs=>observer.observe(imgs));
+        </script>
+    </body>
+</html>

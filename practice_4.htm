@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <title>title card</title>
+    <body bgcolor="blue"><div class="content">
+        <div class="container">
+            <div class="img">
+                <img src="https://images1.wionews.com/images/wion/900x1600/2023/4/28/1682672978839_waterfalls49762161920.jpg"></div>
+                <div class="carts">
+                <h1 id="first-cart" class="cart-title">cart1</h1>
+                    <p>the location is greenary in nature and as well as beautiful</p></div>
+                </div>
+        <div class="container">
+            <div class="img">
+                <img src="https://images1.wionews.com/images/wion/900x1600/2023/4/28/1682672978839_waterfalls49762161920.jpg"></div>
+                <div class="carts">
+                <h1 id="first-cart" class="cart-title">cart1</h1>
+                    <p>the location is greenary in nature and as well as beautiful</p></div>
+                </div>
+        <div class="container">
+            <div class="img">
+                <img src="https://images1.wionews.com/images/wion/900x1600/2023/4/28/1682672978839_waterfalls49762161920.jpg"></div>
+                <div class="carts">
+                <h1 id="first-cart" class="cart-title">cart1</h1>
+                    <p>the location is greenary in nature and as well as beautiful</p></div>
+                </div></div>
+    <style>
+
+        .body{
+            background-color: rgb(7, 170, 170);
+           
+        }
+        .content{
+            display: flex;
+            gap: 20px;
+        }
+        .container{
+            height: 400px;
+            width: 250px;
+            overflow: hidden;
+            object-fit: cover;
+            border:2px solid black;
+            background-color: rgb(150, 231, 255);
+        }
+        .container img{
+            height:200px;
+            width: 200px;
+            object-fit: cover;
+            margin-top: 0px;
+            align-items: center;
+            padding: 15px;
+        }
+        .cart-title{
+            margin-top: 0px;
+            margin-left: 15px;
+            font-size: 20px;
+           font-weight:bold ;
+           align-items: left;
+           text-transform: uppercase;
+        }
+        .carts p{
+            font-style: italic;
+            overflow: hidden;
+            margin-left: 5px;
+            padding: 5px;
+        }
+    </style>
+</body>
+<script>
+    /*document.querySelectorAll(".cart-title").forEach(title1=>{
+    title1.style.color="red";});*/
+    let title=document.querySelectorAll(".cart-title")
+    title[0].style.color="red"
+    title[1].style.color="green"
+    title[2].style.color="purple"
+    console.log(title)
+    document.querySelector(".cart-title").style.color="red"
+
+</script>
+    </html>

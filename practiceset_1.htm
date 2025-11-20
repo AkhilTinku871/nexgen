@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <title>practice set</title>
+    <body>
+        <script>
+            let checkAgain=true
+            while(checkAgain){
+            let age=prompt("mama nee age kottu?")
+            age=Number.parseInt(age)
+            const canDrive=(age)=>{
+                return age>=18?true:false
+            }
+            if(age<=0){
+                alert("jara chusukoni ivvu nee age")
+                break
+            }
+            if(canDrive(age)){
+                alert("bandi tholachu mama nv")
+            }
+            else{
+                 alert("kastam pedda manishi ayyaka ra")
+            }
+            checkAgain=confirm("malla age kottalanukunte \"OK\" kottu ?")
+        }
+        </script>
+    </body>
+</html>
